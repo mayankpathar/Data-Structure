@@ -15,18 +15,25 @@ int checkArray(int a[], int n)
     for (int i = 0; i < n - 1; i++)
     {
         if (a[i] > a[i + 1])
+        {
             return 0;
+        }
     }
 
     for (int i = 0; i < n - 1; i++)
     {
         if (a[i] == a[i + 1])
+        {
             count++;
+        }
         else
+        {
             count = 1;
-
+        }
         if (count >= 3)
+        {
             return 1;
+        }
     }
 
     return 0;
@@ -49,9 +56,12 @@ int main()
     }
 
     if (checkArray(a, n))
+    {
         printf("1");
+    }
     else
+    {
         printf("0");
-
+    }
     return 0;
 }
