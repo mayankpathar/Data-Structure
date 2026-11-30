@@ -62,8 +62,9 @@ int main()
     printf("Minimum number: ");
 
     if (sign == -1)
+    {
         printf("-");
-
+    }
     for (int i = 0; i < n; i++)
     {
         printf("%d", digit[i]);
